@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Film Palette · 影视配色灵感库</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="logo">✦ Film Palette</span>
+      <span class="logo-sub">影视配色灵感库</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-beam"></div>
+      <div class="hero-content">
+        <h1 class="hero-title">The Cinema<br>of Color</h1>
+        <p class="hero-desc-en">Color Palettes from Classic Films</p>
+        <p class="hero-desc">从经典电影中提取配色灵感，收集每一帧的光影美学</p>
+      </div>
+    </section>
+
+    <section class="gallery-section">
+      <div class="gallery-inner">
+
+        <nav class="filter-bar" role="tablist">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="filter-btn" data-filter="retro" role="tab" aria-selected="false">复古</button>
+          <button class="filter-btn" data-filter="cyber" role="tab" aria-selected="false">赛博</button>
+          <button class="filter-btn" data-filter="healing" role="tab" aria-selected="false">治愈</button>
+        </nav>
+
+        <div class="gallery-grid" id="gallery"></div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>收集光影 · 致敬每一帧</p>
+    <p class="footer-en">Frame by Frame · A Love Letter to Color</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <div class="modal-overlay" id="modal">
+    <div class="modal-content" role="dialog" aria-modal="true">
+      <button class="modal-close" aria-label="关闭">&times;</button>
+      <div class="modal-poster-wrap">
+        <img class="modal-poster" id="modalPoster" src="" alt="">
+      </div>
+      <div class="modal-body">
+        <div class="modal-header">
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <p class="modal-title-original" id="modalTitleOriginal"></p>
+          <p class="modal-meta" id="modalMeta"></p>
+        </div>
+        <div class="modal-description" id="modalDescription"></div>
+        <div class="modal-swatches" id="modalSwatches"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
